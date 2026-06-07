@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مؤسسة جَسْر - الوادي الجديد</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <style>
+        :root { --primary: #1e4d2b; --secondary: #d4af37; --dark: #222; --light: #f9f9f9; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--light); color: var(--dark); overflow-x: hidden; padding-bottom: 90px; }
+        header { background-color: var(--primary); color: white; padding: 15px 30px; position: fixed; width: 100%; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        header .logo { font-size: 24px; font-weight: bold; color: var(--secondary); }
+        .slide-section { min-height: 100vh; padding: 120px 40px 60px 40px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; border-bottom: 2px solid #ddd; }
+        .slide-section:nth-child(even) { background-color: #ffffff; }
+        .section-badge { background-color: var(--secondary); color: var(--primary); padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 14px; margin-bottom: 15px; }
+        h1 { font-size: 40px; color: var(--primary); margin-bottom: 20px; }
+        h2 { font-size: 32px; color: var(--primary); margin-bottom: 25px; }
+        .subtitle { font-size: 20px; color: #555; margin-bottom: 30px; max-width: 900px; line-height: 1.6; }
+        .grid-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 20px; max-width: 1200px; width: 100%; }
+        .card { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 6px 15px rgba(0,0,0,0.05); width: 280px; border-top: 4px solid var(--primary); text-align: right; }
+        .card i { font-size: 35px; color: var(--primary); margin-bottom: 15px; display: block; text-align: center; }
+        .card h3 { margin-bottom: 10px; color: var(--primary); font-size: 18px; text-align: center; }
+        .card p { font-size: 14px; color: #666; line-height: 1.6; }
+        .dots-nav { position: fixed; left: 25px; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; gap: 10px; z-index: 1000; }
+        .dot { width: 12px; height: 12px; background-color: #bbb; border-radius: 50%; cursor: pointer; transition: 0.3s; }
+        .dot.active { background-color: var(--secondary); transform: scale(1.4); }
+        .presenter-notes { background: rgba(30, 77, 43, 0.98); color: white; padding: 15px 30px; position: fixed; bottom: 0; width: 100%; text-align: center; font-size: 16px; direction: rtl; border-top: 4px solid var(--secondary); z-index: 1001; }
+        @media (max-width: 768px) { h1 { font-size: 28px; } h2 { font-size: 22px; .slide-section { padding: 100px 20px 40px 20px; } .dots-nav { display: none; } .card { width: 100%; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">مؤسسة جَسْر <i class="fa-solid fa-bridge"></i></div>
+        <div>محافظة الوادي الجديد</div>
+    </header>
+
+    <div class="dots-nav" id="dotsNav"></div>
+
+    <!-- الجزء 1 -->
+    <section class="slide-section" id="slide1" data-note="رحب بسيادة المحافظ والحضور، وعرّفهم بنفسك وفكرتك الاستثمارية في شباب المحافظة.">
+        <div class="section-badge">الجزء 1: واجهة العرض والمقدمة</div>
+        <h1>مؤسسة جَسْر لإدارة الكفاءات</h1>
+        <p class="subtitle">رؤية استراتيجية لربط مشروعات التخرج بالتنمية المستدامة بمحافظة الوادي الجديد</p>
+        <div style="font-size: 20px; margin-top: 25px;">
+            <p><strong>إعداد وعرض الباحث:</strong> محمد خالد هارون</p>
+            <p style="color: var(--primary); font-weight: bold; margin-top: 10px;">تحت رعاية وتوجيهات السيد المحافظ الدكتورة حنان مجدي</p>
+        </div>
+    </section>
+
+    <!-- الجزء 2 -->
+    <section class="slide-section" id="slide2" data-note="استعرض الأجندة بشكل سريع لتوحي للحضور بأن العرض غاية في التنظيم والتكامل.">
+        <div class="section-badge">الجزء 2: الأجندة وجدول الأعمال</div>
+        <h2>أجندة عناصر ومحاور العرض</h2>
+        <div class="grid-container">
+            <div class="card"><i class="fa-solid fa-circle-question"></i><h3>١. التحدي والبديل</h3><p>رصد الفجوة الحالية والحل الابتكاري المطروح.</p></div>
+            <div class="card"><i class="fa-solid fa-building-shield"></i><h3>٢. الرعاية والقيادة</h3><p>أهمية مظلة المحافظة ودور د. حنان مجدي.</p></div>
+            <div class="card"><i class="fa-solid fa-graduation-cap"></i><h3>٣. حصر القدرات</h3><p>استعراض الكليات الحكومية والأهلية بالوادي.</p></div>
+            <div class="card"><i class="fa-solid fa-sitemap"></i><h3>٤. التنفيذ والاستدامة</h3><p>الهيكل الإداري، آلية العمل، والعوائد المتوقعة.</p></div>
+        </div>
+    </section>
+
+    <!-- الجزء 3 -->
+    <section class="slide-section" id="slide3" data-note="اشرح فكرة إخراج المشاريع للنور لحل قضايا المحافظة وتزويد الطلاب بخبرة سوق العمل.">
+        <div class="section-badge">الجزء 3: المشكلة والحل المقترح</div>
+        <h2>استغلال طاقات مشروعات التخرج</h2>
+        <div class="grid-container">
+            <div class="card" style="border-top-color: #d9534f;"><i class="fa-solid fa-circle-xmark" style="color: #d9534f;"></i><h3>الفجوة الحالية</h3><p>بقاء مشروعات الخريجين حبيسة الأدراج دون استفادة عملية، وتخرج الطالب بلا خبرة في سوق العمل.</p></div>
+            <div class="card" style="border-top-color: #5cb85c;"><i class="fa-solid fa-lightbulb" style="color: #5cb85c;"></i><h3>الحل البديل</h3><p>تحويل مشروعات تخرج طلاب السنة النهائية إلى خطط تنفيذية تخدم احتياجات المحافظة بشكل ميداني ومباشر.</p></div>
+        </div>
+    </section>
+
+    <!-- الجزء 4 -->
+    <section class="slide-section" id="slide4" data-note="أكّد على رؤية جعل الوادي الجديد النموذج الرائد في مصر للاعتماد التنموي على الخريجين.">
+        <div class="section-badge">الجزء 4: الرؤية والرسالة للمنظمة</div>
+        <h2>الرؤية والرسالة الاستراتيجية</h2>
+        <p class="subtitle"><strong>👁️ رؤيتنا:</strong> أن تصبح محافظة الوادي الجديد النموذج الريادي الأول في مصر الذي يحقق التنمية المستدامة الشاملة بسواعد وعقول خريجيه.</p>
+        <p class="subtitle"><strong>✉️ رسالتنا:</strong> تشييد جسر شراكة ذكي يربط المؤسسات التعليمية بالأجهزة التنفيذية، لتحويل الأبحاث العلمية إلى مشاريع تنموية على أرض الواقع.</p>
+    </section>
+
+    <!-- الجزء 5 -->
+    <section class="slide-section" id="slide5" data-note="أبرز تماشي الفكرة مع توجهات د. حنان مجدي في التحول الرقمي وتمكين الشباب بالواحات.">
+        <div class="section-badge">الجزء 5: المظلة الرسمية ورؤية القيادة</div>
+        <h2>مظلة المحافظة ودور القيادة الرشيدة</h2>
+        <div class="grid-container">
+            <div class="card"><i class="fa-solid fa-landmark"></i><h3>ديوان عام المحافظة</h3><p>العمل تحت إشراف وتنسيق مباشر لضمان تذليل كافة العقبات الإدارية والأمنية والميدانية أمام الطلاب.</p></div>
+            <div class="card"><i class="fa-solid fa-gauge-high"></i><h3>توجيهات د. حنان مجدي</h3><p>يرتكز المشروع على رؤية السيد المحافظ الداعمة لتمكين الشباب، والتحول الرقمي، وتشجيع الاقتصاد الأخضر المستدام.</p></div>
+        </div>
+    </section>
+
+    <!-- الجزء 6: حصر كليات جامعة الوادي الجديد الحكومية الفعالة على أرض الواقع -->
+    <section class="slide-section" id="slide6" data-note="استعرض الكليات الحكومية الفعلية بحماس، وبيّن كيف يمكن لطلاب القطاع الطبي، والهندسة، والزراعة، والآداب حل مشكلات المحافظة بشكل واقعي وميداني.">
+        <div class="section-badge">الجزء 6: حصر جامعة الوادي الجديد (الحكومية)</div>
+        <h2>كليات جامعة الوادي الجديد الحكومية الفعالة</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>كليات القطاع الطبي (طب، صيدلة، تمريض)</h3>
+                <p>إطلاق قوافل طبية وصيدلانية دورية للقرى النائية بالمراكز، وتطوير منظومات الرعاية الصحية الأولية.</p>
+            </div>
+            <div class="card">
+                <h3>كلية الزراعة والطب البيطري</h3>
+                <p>مكافحة آفات النخيل (سوسة النخيل الحمراء)، تطوير صناعات التمور، وتحسين السلالات الحيوانية بالواحات.</p>
+            </div>
+            <div class="card">
+                <h3>كلية الهندسة والعلوم</h3>
+                <p>أبحاث وتقنيات استكشاف المياه الجوفية، دراسات التربة، واستغلال الطاقة الشمسية في تشغيل آبار الري.</p>
+            </div>
+            <div class="card">
+                <h3>كليات العلوم الإنسانية والرياضية (تربية، آداب، علوم الرياضة)</h3>
+                <p>مشروعات محو الأمية، دراسات جغرافية الواحات، وتطوير برامج الدمج المجتمعي والأنشطة الشبابية بالمحافظة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الجزء 7: حصر كليات وتخصصات جامعة الوادي الجديد الأهلية الرسمية -->
+    <section class="slide-section" id="slide7" data-note="تحدث عن القيمة المضافة لجامعة الوادي الجديد الأهلية بكلياتها الخمس الرسمية وبرامجها الموجهة لخدمة بيئة ومستقبل المحافظة.">
+        <div class="section-badge">الجزء 7: حصر جامعة الوادي الجديد الأهلية</div>
+        <h2>تخصصات جامعة الوادي الجديد الأهلية الرسمية</h2>
+        <div class="grid-container">
+            <div class="card">
+                <i class="fa-solid fa-wheat-awn"></i>
+                <h3>كليتا الزراعة والعلوم</h3>
+                <p>تطبيق برامج التكنولوجيا الحيوية واستزراع الأراضي الصحراوية، وأبحاث الطاقة المتجددة والفيزياء الحيوية.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-prescription-bottle-medical"></i>
+                <h3>كليتا الصيدلة والطب البيطري</h3>
+                <p>توجيه أبحاث التخرج نحو الكيمياء الحيوية الدوائية، والأدلة الجنائية، والرعاية البيطرية للثروة الحيوانية بالصحراء.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-language"></i>
+                <h3>كلية اللغات والعلوم الإنسانية</h3>
+                <p>مشروعات ترجمة وتوثيق معالم الواحات لتنشيط السياحة البيئية والأثرية، ودراسات التنمية المجتمعية المحلية.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- الجزء 8 -->
+    <section class="slide-section" id="slide8" data-note="هنا يظهر العمق العلمي؛ طبيعة المحافظة شاسعة وتعتمد على المياه الجوفية، ويجب توجيه المشاريع نحو ذلك.">
+        <div class="section-badge">الجزء 8: الإطار العلمي لطبيعة المحافظة</div>
+        <h2>الارتكاز على طبيعة المحافظة العلمية والجغرافية</h2>
+        <div class="grid-container">
+            <div class="card"><h3>التحدي الجغرافي والشاسع</h3><p>مواجهة تباعد المراكز عبر حلول ذكية كالقوافل الطبية الرقمية، ومنظومات النقل والإدارة الذكية للقرى النائية.</p></div>
+            <div class="card"><h3>التحدي المائي والبيئي</h3><p>بما أن المياه الجوفية هي شريان الحياة، تلتزم أبحاث الطلاب بابتكار وتطبيق أساليب ري حديثة تضمن صفر هدر مائي.</p></div>
+        </div>
+    <!-- الجزء 9: الهيكل التنظيمي المقترح لإدارة الكوادر والمؤسسة -->
+    <section class="slide-section" id="slide9" data-note="اشرح الهيكل بسلاسة؛ مجلس إدارة علوي برئاسة المحافظ للقرارات السيادية، وثلاث وحدات داخلية للعمل اليومي الميداني.">
+        <div class="section-badge">الجزء 9: الهيكل التنظيمي للمؤسسة</div>
+        <h2>الهيكل الإداري المقترح لـ "مؤسسة جَسْر"</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>مجلس الإدارة العلوي</h3>
+                <p>يترأسه السيد المحافظ ويضم في عضويته رؤساء الجامعات ووكلاء الوزارات المعنية لضمان القوة القانونية والتنفيذية.</p>
+            </div>
+            <div class="card">
+                <h3>وحدة حصر الاحتياجات</h3>
+                <p>تتولى التنسيق الدائم مع رؤساء المراكز ومجالس المدن لتحديد المشكلات الفعلية التي تحتاج لحلول علمية في الواقع.</p>
+            </div>
+            <div class="card">
+                <h3>وحدة الربط والمتابعة</h3>
+                <p>تحول تلك المشكلات إلى عناوين لمشروعات التخرج داخل الكليات وتتابع تواجد الطلاب الميداني خطوة بخطوة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الجزء 10: آلية التنفيذ الميداني ودورة العمل السنوية -->
+    <section class="slide-section" id="slide10" data-note="وضّح لسيادة المحافظ الجدول الزمني، كيف نبدأ مع بداية العام الدراسي وننتهي في الصيف بتسليم حلول هندسية وبرمجية جاهزة فوراً.">
+        <div class="section-badge">الجزء 10: آلية التنفيذ الميداني للطلاب</div>
+        <h2>دورة العمل السنوية الميدانية للطلاب</h2>
+        <div class="grid-container">
+            <div class="card">
+                <h3>١. سبتمبر (الحصر)</h3>
+                <p>ترسل المحافظة قائمة بالاحتياجات والمشاكل الحقيقية للجامعات.</p>
+            </div>
+            <div class="card">
+                <h3>٢. أكتوبر (الربط)</h3>
+                <p>يختار طلاب السنة النهائية هذه النقاط كمشروعات تخرج رسمية لهم.</p>
+            </div>
+            <div class="card">
+                <h3>٣. طوال العام (الميدان)</h3>
+                <p>ينزل الطلاب للمواقع لجمع البيانات والتطبيق العملي بدعم مجلس المدينة.</p>
+            </div>
+            <div class="card">
+                <h3>٤. يونيو (التسليم)</h3>
+                <p>تُناقش المشاريع وتُسلّم النتائج والتطبيقات للمحافظة لتدخل حيز التشغيل البشري والتنموي.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الجزء 11: العوائد والخبرات المكتسبة للطلاب وسوق العمل المحلي -->
+    <section class="slide-section" id="slide11" data-note="هذا هو مربط الفرس، معادلة الكل رابح؛ المحافظة تحصل على استشارات مجانية، الطالب يكسب خبرة، والجامعة ترتفع قيمتها المجتمعية.">
+        <div class="section-badge">الجزء 11: العوائد والخبرات المكتسبة</div>
+        <h2>الفوائد التنافسية المكتسبة للطلاب والمحافظة</h2>
+        <div class="grid-container">
+            <div class="card">
+                <i class="fa-solid fa-building-user"></i>
+                <h3>للمحافظة والأجهزة</h3>
+                <p>الحصول على دراسات، استشارات، حلول هندسية وبرمجية مبتكرة ومجانية وبأقل تكاليف تنفيذية ممكنة.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-id-card"></i>
+                <h3>للطالب وسوق العمل</h3>
+                <p>اكتساب خبرة ميدانية حقيقية والحصول على شهادة خبرة موثقة من المحافظة ترفع جاهزيته لسوق العمل فوراً.</p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-school"></i>
+                <h3>للجامعات والتعليم</h3>
+                <p>ربط البحث الأكاديمي والتعليمي بالمسؤولية المجتمعية الحقيقية مما يرفع من تصنيف الجامعة محلياً ودولياً.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- الجزء 12: خطة الاستدامة والتوصيات المستقبلية للمؤسسة -->
+    <section class="slide-section" id="slide12" data-note="اختم التوصيات بنظرة مستقبلية واعدة، وهي تحويل الفكرة لاحقاً لحاضنة أعمال تدعم المشروعات لتصبح شركات ناشئة للشباب بالواحات.">
+        <div class="section-badge">الجزء 12: الاستدامة والتوصيات</div>
+        <h2>ضمانات الاستدامة والخطط المستقبلية للفكرة</h2>
+        <div class="grid-container" style="text-align: right; max-width: 800px; display: block; margin: 0 auto;">
+            <p class="subtitle" style="font-size: 18px; margin-bottom: 15px;"><i class="fa-solid fa-check" style="color: var(--secondary); margin-left: 10px;"></i> تخصيص دعم مالي رمزي من ميزانية خدمات المحافظة لتمويل الخامات الأولية لمشروعات التخرج المتميزة.</p>
+            <p class="subtitle" style="font-size: 18px; margin-bottom: 15px;"><i class="fa-solid fa-check" style="color: var(--secondary); margin-left: 10px;"></i> إعطاء الطلاب أصحاب المشروعات التطبيقية الناجحة أولوية أولى في أي تعاقدات أو مشروعات مستقبلية تطلقها المحافظة.</p>
+            <p class="subtitle" style="font-size: 18px; margin-bottom: 15px;"><i class="fa-solid fa-check" style="color: var(--secondary); margin-left: 10px;"></i> التوسع المستقبلي لتحويل المؤسسة لحاضنة أعمال رسمية تولد منها شركات ناشئة تساهم في النمو الاقتصادي للوادي الجديد.</p>
+        </div>
+    </section>
+
+    <!-- الجزء 13: الخاتمة والشكر وتلقي المناقشات والأسئلة -->
+    <section class="slide-section" id="slide13" data-note="الآن انهي العرض بانحناءة احترام وتقدير لسيادة المحافظ والحضور، وافتح باب النقاش لتلقي أسئلتهم بكل ثقة.">
+        <div class="section-badge">الجزء 13: الخاتمة والشكر والتقدير</div>
+        <h2>شكر وتقدير وفتح باب النقاش</h2>
+        <p class="subtitle" style="font-style: italic; font-size: 24px; color: var(--primary); font-weight: 500;">
+            "في الختام، أتوجه بخالص الشكر وعظيم التقدير لسيادتكم على حسن الاستماع، وللقيادة الرشيدة بمحافظة الوادي الجديد على دعمها اللامحدود لطاقات الشباب لرفعة واحتنا الغالية وتنميتها."
+        </p>
+        <p style="font-size: 22px; font-weight: bold; margin-top: 35px; color: var(--dark);">مقدم المقترح والباحث: محمد خالد هارون</p>
+        <p style="font-size: 16px; color: #777; margin-top: 10px;">يسعدني الآن تلقي استفسارات ومناقشات سيادتكم الموقرة لبدء العمل.</p>
+    </section>
+
+    <!-- شريط الدليل الصوتي والملاحظات لمحمد أسفل الموقع لتسهيل العرض -->
+    <div class="presenter-notes" id="presenterNotes">
+        <strong>💡 دليل الشرح الشفهي لمحمد الآن:</strong> <span id="noteText">جاري التحديث تلقائياً عند النزول لأسفل...</span>
+    </div>
+
+    <!-- برمجة تفاعلية الموقع وحساب التنقلات والسكرول والملاحظات الشفهية المساعدة -->
+    <script>
+        const sections = document.querySelectorAll('.slide-section');
+        const dotsNav = document.getElementById('dotsNav');
+        const noteText = document.getElementById('noteText');
+
+        // إنشاء النقط الجانبية ديناميكياً حسب عدد الأقسام (13)
+        sections.forEach((section, index) => {
+            const dot = document.createElement('div');
+            dot.classList.add('dot');
+            if(index === 0) dot.classList.add('active');
+            
+            // عند الضغط على النقطة يتم الانتقال بسلاسة للقسم الخاص بها
+            dot.addEventListener('click', () => {
+                section.scrollIntoView({ behavior: 'smooth' });
+            });
+            dotsNav.appendChild(dot);
+        });
+
+        // مراقبة سكرول الصفحة لتحديث النقطة النشطة ونص الملاحظات بالأسفل
+        window.addEventListener('scroll', () => {
+            let currentSectionIndex = 0;
+            
+            sections.forEach((section, index) => {
+                const rect = section.getBoundingClientRect();
+                // إذا كان القسم يحتل منتصف الشاشة تقريباً
+                if (rect.top <= window.innerHeight / 2 && rect.bottom >= window.innerHeight / 2) {
+                    currentSectionIndex = index;
+                }
+            });
+
+            // تحديث الشكل النشط للنقط الجانبية
+            document.querySelectorAll('.dot').forEach((dot, index) => {
+                if(index === currentSectionIndex) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+
+            // تغيير النص الشفهي المساعد لك في الفوتر تلقائياً
+            const currentSection = sections[currentSectionIndex];
+            noteText.innerText = currentSection.getAttribute('data-note');
+        });
+
+        // تشغيل النوتة التعريفية الأولى مباشرة عند فتح الموقع
+        noteText.innerText = sections[0].getAttribute('data-note');
+    </script>
+</body>
+</html>
+
